@@ -57,9 +57,41 @@ section h2 {
     color: #672F36;
 }
 
+.comparison {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.comparison-card {
+    background-color: #F5F0E6;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+.comparison-card h3 {
+    color: #672F36;
+}
+
+.takeaway {
+    border-left: 3px solid #A98745;
+    padding-left: 15px;
+    margin-top: 20px;
+}
+
+.takeaway h3 {
+    color: #344C3C;
+}
+
 footer {
     background-color: #24211D;
     color: #F5F0E6;
     text-align: center;
     padding: 20px;
+}
+
+@media (max-width: 650px) {
+    .comparison {
+        grid-template-columns: 1fr;
+    }
 }
