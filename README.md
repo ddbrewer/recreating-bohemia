@@ -1,4 +1,4 @@
-# Recreating Bohemia: History vs. Fiction in the video game Kingdom Come: Deliverance
+# Recreating Bohemia: History vs. Fiction
 
 This website was developed by Dylan Brewer for the ENGL-1020-908 Remix Assignment at East Tennessee State University.
 The purpose of this project is to explore the relationship between historical accuracy and creative interpretation in Kingdom Come: Deliverance. Through comparisons of politics, social mobility, literacy, geography, and religion, the website examines how the developers at Warhorse Studios adapted medieval history for a modern gaming audience.
