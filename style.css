@@ -83,6 +83,12 @@ section h2 {
     color: #344C3C;
 }
 
+/* Trying to create MLA-format indention style */
+#works-cited p {
+    padding-left: 30px;
+    text-indent: -30px;
+}
+
 footer {
     background-color: #24211D;
     color: #F5F0E6;
