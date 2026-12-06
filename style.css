@@ -121,6 +121,7 @@ section h2 {
 #works-cited p {
     padding-left: 30px;
     text-indent: -30px;
+    overflow-wrap: anywhere;
 }
 
 footer {
