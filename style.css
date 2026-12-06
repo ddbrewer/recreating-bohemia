@@ -73,6 +73,24 @@ section h2 {
     color: #672F36;
 }
 
+.section-image {
+    text-align: center;
+    margin: 20px auto;
+}
+
+.section-image img {
+    width: 100%;
+    max-width: 700px;
+    height: auto;
+    border-radius: 8px;
+}
+
+.section-image figcaption {
+    font-size: 14px;
+    color: #24211D;
+    margin-top: 5px;
+}
+
 .comparison {
     display: grid;
     grid-template-columns: 1fr 1fr;
@@ -115,5 +133,33 @@ footer {
 @media (max-width: 650px) {
     .comparison {
         grid-template-columns: 1fr;
+    }
+
+    header {
+        padding: 15px;
+    }
+
+    header img {
+        width: 55px;
+        float: none;
+        display: block;
+        margin: 0 auto;
+    }
+
+    header h1 {
+        font-size: 28px;
+    }
+
+    header p {
+        font-size: 14px;
+    }
+
+    nav {
+        padding: 8px;
+    }
+
+    nav a {
+        padding: 6px;
+        font-size: 14px;
     }
 }
