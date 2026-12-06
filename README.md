@@ -6,12 +6,15 @@ The purpose of this project is to explore the relationship between historical ac
 ## ✨ Features
 
 **Responsive Design:** Adapts cleanly to mobile devices, tablets, laptops, and desktop screens.
+
 **Historical Comparisons:** Examines five major aspects of medieval Bohemia.
+
 **Visual References:** Uses screenshots and images to support historical research.
 
 ## 🛠️ Built With
 
 **Frontend:** HTML5 and CSS3.
+
 **Deployment:** GitHub Pages.
 
 ## 🌐 Live Website
