@@ -13,10 +13,26 @@ body {
 }
 
 header {
-    background-color: #344C3C; /* Forest green color*/
-    color: #F5F0E6; /* Lighter ivory color */
-    padding: 10px;
+    background-color: #344C3C;
+    background-image: linear-gradient(
+        rgba(52, 76, 60, 0.8),
+        rgba(52, 76, 60, 0.8)
+    ), url("images/castle-landscape.png");
+    background-size: cover;
+    background-position: center;
+    color: #F5F0E6;
+    padding: 30px;
     text-align: center;
+}
+
+header img {
+    width: 75px;
+    float: left;
+    margin-left: 20px;
+}
+
+header h1 {
+    margin: 10px;
 }
 
 nav {
@@ -28,7 +44,7 @@ nav {
 nav a,
 footer a {
     display: inline-block;
-    color: #F5F0E6;
+    color: #F5F0E6; /* Lighter ivory color */
     text-decoration: none;
     padding: 10px;
     border-radius: 5px;
