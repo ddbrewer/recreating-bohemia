@@ -6,15 +6,15 @@ html {
 
 body {
     margin: 0;
-    background-color: #F5F0E6;
-    color: #24211D;
+    background-color: #F5F0E6; /* Warm parchment color */
+    color: #24211D; /* Dark charcoal color */
     font-family: Arial, sans-serif;
     line-height: 1.6;
 }
 
 header {
-    background-color: #344C3C;
-    color: #F5F0E6;
+    background-color: #344C3C; /* Forest green color*/
+    color: #F5F0E6; /* Lighter ivory color */
     padding: 10px;
     text-align: center;
 }
@@ -36,7 +36,7 @@ footer a {
 
 nav a:hover,
 footer a:hover {
-    background-color: #A98745;
+    background-color: #A98745; /* Antique gold color */
     color: #24211D;
 }
 
@@ -70,7 +70,7 @@ section h2 {
 }
 
 .comparison-card h3 {
-    color: #672F36;
+    color: #672F36; /* Deep burgundy color */
 }
 
 .takeaway {
