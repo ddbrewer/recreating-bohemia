@@ -17,7 +17,7 @@ header {
     background-image: linear-gradient(
         rgba(52, 76, 60, 0.8),
         rgba(52, 76, 60, 0.8)
-    ), url("images/castle-landscape.png");
+    ), url("images/castle-landscape.png"); /* Adds castle landscape to header background and covers it in a green gradient */
     background-size: cover;
     background-position: center;
     color: #F5F0E6;
@@ -66,11 +66,13 @@ section {
     background-color: #FFFCF6;
     padding: 25px;
     margin-bottom: 20px;
+    border: 1px solid #672F36; /* Deep burgundy color */
     border-radius: 8px;
 }
 
 section h2 {
     color: #672F36;
+    border-bottom: 2px solid #A98745;
 }
 
 .section-image {
@@ -104,7 +106,7 @@ section h2 {
 }
 
 .comparison-card h3 {
-    color: #672F36; /* Deep burgundy color */
+    color: #672F36;
 }
 
 .takeaway {
@@ -160,6 +162,11 @@ footer {
     }
 
     nav a {
+        padding: 6px;
+        font-size: 14px;
+    }
+
+    nav button {
         padding: 6px;
         font-size: 14px;
     }
