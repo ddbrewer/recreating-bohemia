@@ -15,8 +15,8 @@ body {
 header {
     background-color: #344C3C;
     background-image: linear-gradient(
-        rgba(52, 76, 60, 0.8),
-        rgba(52, 76, 60, 0.8)
+        rgba(52, 76, 60, 0.5),
+        rgba(52, 76, 60, 0.5)
     ), url("images/castle-landscape.png"); /* Adds castle landscape to header background and covers it in a green gradient */
     background-size: cover;
     background-position: center;
@@ -34,15 +34,19 @@ header img {
 header h1 {
     font-family: 'Cinzel', Georgia, serif;
     margin: 10px;
+    letter-spacing: 1px;
 }
 
 header p {
     font-family: 'EB Garamond', Georgia, serif;
-    font-size: 20px;
+    font-size: 22px;
+    font-weight: 400px;
+    line-height: 1.5px;
+
 }
 
 header p i {
-    letter-spacing: 0.4px;
+    letter-spacing: 0.5px;
 }
 
 nav {
@@ -77,6 +81,7 @@ main {
 section {
     background-color: #FFFCF6;
     padding: 25px;
+    padding-top: 5px;
     margin-bottom: 20px;
     border: 1px solid #672F36; /* Deep burgundy color */
     border-radius: 8px;
@@ -86,6 +91,7 @@ section h2 {
     font-family: 'Cinzel', Georgia, serif;
     color: #672F36;
     border-bottom: 2px solid #A98745;
+    padding-bottom: 8px;
 }
 
 .section-image {
