@@ -1,6 +1,6 @@
-// Dark mode toggle button
 const button = document.getElementById("theme-toggle");
 
+// Switch between light and dark mode
 button.addEventListener("click", function(){
     document.body.classList.toggle("dark-mode");
 
