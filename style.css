@@ -32,10 +32,22 @@ header img {
 }
 
 header h1 {
+    font-family: 'Cinzel', Georgia, serif;
     margin: 10px;
 }
 
+header p {
+    font-family: 'EB Garamond', Georgia, serif;
+    font-size: 20px;
+}
+
+header p i {
+    letter-spacing: 0.4px;
+}
+
 nav {
+    font-family: 'EB Garamond', Georgia, serif;
+    font-size: 20px;
     background-color: #24211D;
     padding: 15px;
     text-align: center;
@@ -71,6 +83,7 @@ section {
 }
 
 section h2 {
+    font-family: 'Cinzel', Georgia, serif;
     color: #672F36;
     border-bottom: 2px solid #A98745;
 }
@@ -106,6 +119,8 @@ section h2 {
 }
 
 .comparison-card h3 {
+    font-family: 'EB Garamond', Georgia, serif;
+    font-size: 20px;
     color: #672F36;
 }
 
@@ -116,6 +131,8 @@ section h2 {
 }
 
 .takeaway h3 {
+    font-family: 'EB Garamond', Georgia, serif;
+    font-size: 20px;
     color: #344C3C;
 }
 
