@@ -1,4 +1,4 @@
-/* CSS for the Recreation of Bohemia website, created by Dylan Brewer, for ENGL 1020 at ETSU */
+/* CSS for the Recreation of Bohemia website, colors inspired by starting outfit of Henry of Skalitz */
 
 html {
     scroll-behavior: smooth;
@@ -6,8 +6,8 @@ html {
 
 body {
     margin: 0;
-    background-color: #F5F0E6; /* Warm parchment color */
-    color: #24211D; /* Dark charcoal color */
+    background-color: #F5F0E6;
+    color: #24211D;
     font-family: Arial, sans-serif;
     line-height: 1.6;
 }
@@ -17,7 +17,7 @@ header {
     background-image: linear-gradient(
         rgba(52, 76, 60, 0.5),
         rgba(52, 76, 60, 0.5)
-    ), url("images/castle-landscape.png"); /* Adds castle landscape to header background and covers it in a green gradient */
+    ), url("images/castle-landscape.png");
     background-size: cover;
     background-position: center;
     color: #F5F0E6;
@@ -40,8 +40,8 @@ header h1 {
 header p {
     font-family: 'EB Garamond', Georgia, serif;
     font-size: 22px;
-    font-weight: 400px;
-    line-height: 1.5px;
+    font-weight: 400;
+    line-height: 1.5;
 
 }
 
@@ -57,34 +57,24 @@ nav {
     text-align: center;
 }
 
-nav a,
-footer a {
+nav a, nav button, footer a {
     display: inline-block;
-    color: #F5F0E6; /* Lighter ivory color */
+    color: #F5F0E6;
     text-decoration: none;
     padding: 10px;
     border-radius: 5px;
 }
 
-nav a:hover,
-footer a:hover {
-    background-color: #A98745; /* Antique gold color */
+nav a:hover, nav button:hover, footer a:hover {
+    background-color: #A98745;
     color: #24211D;
 }
 
 nav button {
     background-color: transparent;
-    color: #F5F0E6;
     border: none;
-    padding: 10px;
-    border-radius: 5px;
     font: inherit;
     cursor: pointer;
-}
-
-nav button:hover {
-    background-color: #A98745;
-    color: #24211D;
 }
 
 main {
@@ -95,10 +85,9 @@ main {
 
 section {
     background-color: #FFFCF6;
-    padding: 25px;
-    padding-top: 5px;
+    padding: 5px 25px 25px;
     margin-bottom: 20px;
-    border: 1px solid #672F36; /* Deep burgundy color */
+    border: 1px solid #672F36;
     border-radius: 8px;
 }
 
@@ -107,6 +96,10 @@ section h2 {
     color: #672F36;
     border-bottom: 2px solid #A98745;
     padding-bottom: 8px;
+}
+
+section a {
+    color: #672F36;
 }
 
 .section-image {
@@ -139,9 +132,12 @@ section h2 {
     border-radius: 8px;
 }
 
-.comparison-card h3 {
+.comparison-card h3, .takeaway h3 {
     font-family: 'EB Garamond', Georgia, serif;
     font-size: 20px;
+}
+
+.comparison-card h3 {
     color: #672F36;
 }
 
@@ -152,8 +148,6 @@ section h2 {
 }
 
 .takeaway h3 {
-    font-family: 'EB Garamond', Georgia, serif;
-    font-size: 20px;
     color: #344C3C;
 }
 
@@ -171,6 +165,7 @@ footer {
     padding: 20px;
 }
 
+/* For scaling on smaller device screens */
 @media (max-width: 650px) {
     .comparison {
         grid-template-columns: 1fr;
@@ -199,12 +194,7 @@ footer {
         padding: 8px;
     }
 
-    nav a {
-        padding: 6px;
-        font-size: 14px;
-    }
-
-    nav button {
+    nav a, nav button {
         padding: 6px;
         font-size: 14px;
     }
@@ -212,34 +202,34 @@ footer {
 
 /* Dark mode */
 body.dark-mode {
-    background-color: #1D241F;
-    color: #F5F0E6;
+    background-color: #191B1A;
+    color: #EAE2D3;
 }
 
 .dark-mode section {
-    background-color: #2A2925;
+    background-color: #24211D;
 }
 
 .dark-mode .comparison-card {
-    background-color: #344C3C;
+    background-color: #33342E;
 }
 
 .dark-mode section h2 {
-    color: #F5F0E6;
+    color: #F1E7D4;
 }
 
 .dark-mode .comparison-card h3 {
-    color: #E1C17D;
+    color: #D6BD82;
 }
 
 .dark-mode .takeaway h3 {
-    color: #B8D0BC;
+    color: #B8C3B0;
 }
 
 .dark-mode .section-image figcaption {
-    color: #D1C7B9;
+    color: #C8C0B0;
 }
 
 .dark-mode section a {
-    color: #E1C17D;
+    color: #E8CD91;
 }
