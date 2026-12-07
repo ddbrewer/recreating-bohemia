@@ -56,6 +56,21 @@ footer a:hover {
     color: #24211D;
 }
 
+nav button {
+    background-color: transparent;
+    color: #F5F0E6;
+    border: none;
+    padding: 10px;
+    border-radius: 5px;
+    font: inherit;
+    cursor: pointer;
+}
+
+nav button:hover {
+    background-color: #A98745;
+    color: #24211D;
+}
+
 main {
     max-width: 900px;
     margin: 0 auto;
@@ -170,4 +185,38 @@ footer {
         padding: 6px;
         font-size: 14px;
     }
+}
+
+/* Dark mode */
+body.dark-mode {
+    background-color: #1D241F;
+    color: #F5F0E6;
+}
+
+.dark-mode section {
+    background-color: #2A2925;
+}
+
+.dark-mode .comparison-card {
+    background-color: #344C3C;
+}
+
+.dark-mode section h2 {
+    color: #F5F0E6;
+}
+
+.dark-mode .comparison-card h3 {
+    color: #E1C17D;
+}
+
+.dark-mode .takeaway h3 {
+    color: #B8D0BC;
+}
+
+.dark-mode .section-image figcaption {
+    color: #D1C7B9;
+}
+
+.dark-mode section a {
+    color: #E1C17D;
 }
